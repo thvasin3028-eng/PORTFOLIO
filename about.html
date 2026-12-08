@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About | [Your Name] - Digital Marketer</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f7f9fc;--card:#fff;--ink:#1c2740;--mute:#5d6b85;--acc:#2563eb;--acc2:#1e40af;--line:#e3e8f1}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{max-width:1080px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-weight:700;font-size:1.2rem}.logo span{color:var(--acc)}
+nav ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:8px 14px;border-radius:8px;color:var(--mute);font-weight:500;transition:.25s;position:relative}
+nav a:hover{color:var(--acc);background:#eef3ff}
+nav a.on{color:var(--acc);background:#e6eeff}
+main{max-width:1080px;margin:auto;padding:64px 24px}
+h1{font-size:clamp(2.2rem,5vw,3.5rem);line-height:1.15;letter-spacing:-.02em}
+h2{font-size:2rem;margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:36px;max-width:60ch}
+.btn{display:inline-block;padding:13px 28px;border-radius:10px;font-weight:600;transition:.25s;border:2px solid var(--acc)}
+.btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:var(--acc2);border-color:var(--acc2);transform:translateY(-3px);box-shadow:0 10px 22px rgba(37,99,235,.28)}
+.btn.o{color:var(--acc)}.btn.o:hover{background:var(--acc);color:#fff;transform:translateY(-3px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(28,39,64,.1);border-color:var(--acc)}
+.card h3{margin-bottom:6px}.card p{color:var(--mute);font-size:.95rem}
+.ic{width:46px;height:46px;border-radius:12px;background:#e6eeff;color:var(--acc);display:grid;place-items:center;font-weight:700;margin-bottom:14px;transition:.3s}
+.card:hover .ic{background:var(--acc);color:#fff;transform:rotate(-8deg) scale(1.08)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;min-height:68vh}
+.hero p{color:var(--mute);margin:18px 0 28px;max-width:52ch;font-size:1.1rem}
+.tag{display:inline-block;background:#e6eeff;color:var(--acc);padding:6px 14px;border-radius:99px;font-weight:600;font-size:.9rem;margin-bottom:16px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stats .card{text-align:center}.stats b{font-size:2rem;color:var(--acc);display:block}
+.in{opacity:0;transform:translateY(24px);animation:up .8s ease forwards}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}.d4{animation-delay:.6s}
+@keyframes up{to{opacity:1;transform:none}}
+.float{animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.bar{height:9px;background:#e3e8f1;border-radius:9px;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),#60a5fa);border-radius:9px;animation:fill 1.4s .4s ease forwards}
+@keyframes fill{to{width:var(--w)}}
+.row{display:flex;justify-content:space-between;font-weight:600}.row span{color:var(--acc)}
+.tl{border-left:3px solid var(--line);padding-left:28px;display:grid;gap:22px}
+.tl .card{position:relative}
+.tl .card:before{content:"";position:absolute;left:-39px;top:30px;width:15px;height:15px;border-radius:50%;background:var(--acc);border:3px solid var(--bg);transition:.3s}
+.tl .card:hover:before{transform:scale(1.4)}
+.yr{color:var(--acc);font-weight:600;font-size:.9rem}
+form{display:grid;gap:14px}
+input,textarea{width:100%;padding:14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;transition:.25s}
+input:focus,textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px #e6eeff}
+.two{display:grid;grid-template-columns:1fr 1.2fr;gap:28px}
+footer{text-align:center;padding:28px;color:var(--mute);border-top:1px solid var(--line);font-size:.9rem}
+a:focus-visible,.btn:focus-visible{outline:3px solid #93b4ff;outline-offset:2px}
+@media(max-width:780px){.hero,.two{grid-template-columns:1fr}.hero{min-height:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.in{opacity:1;transform:none}.bar i{width:var(--w)}}</style></head><body>
+<header><nav><a class="logo" href="index.html">[Your Name]<span>.</span></a><ul><li><a href="index.html">Home</a></li><li><a href="about.html" class=on>About</a></li><li><a href="skills.html">Skills</a></li><li><a href="experience.html">Experience</a></li><li><a href="contact.html">Contact Me</a></li></ul></nav></header>
+<main><div class="two"><div class="in"><h2>About me</h2><p class="sub">Digital marketer focused on results you can measure.</p></div>
+<div class="card in d1"><p style="color:var(--ink)">I am [Your Name], a digital marketer who plans, launches and improves paid and organic campaigns. I work with Meta Ads, Google Ads, SEO and ChatGPT Ads to find the right audience and lower the cost of every lead.</p><br>
+<p>I track every campaign, test new ideas each week and report in plain language. Replace this text with your own story, location and goals.</p><br><a class="btn p" href="contact.html">Work with me</a></div></div>
+<div class="grid in d2" style="margin-top:36px"><div class="card"><h3>Clear reporting</h3><p>Simple reports that show spend, leads and return.</p></div><div class="card"><h3>Always testing</h3><p>New ads, audiences and keywords tested every week.</p></div><div class="card"><h3>Goal first</h3><p>Every campaign starts with your business target.</p></div></div></main>
+<footer>&copy; 2026 [Your Name]. Digital Marketing Portfolio.</footer></body></html>
